@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+aiosqlite
+opencv-python
+pandas
+pytest
+pytest-asyncio
+httpx
+structlog
+rich
+python-multipart
+ultralytics
